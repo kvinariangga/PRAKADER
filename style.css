@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    justify-content: space-between;
+    background-color: pink;
+    color: white;
+    padding: 10px;
+    position: sticky;
+    z-index: 100;
+    text-decoration: none;
+}
+
+.nav-kiri{
+    font-size: 24px;
+    font-weight: bold;
+    align-items: center;
+}
+
+.nav-kanan{
+    list-style: none;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    padding-right: 20px;
+}
+
+.nav-kanan li a {
+    text-decoration: none;
+
+}
+
+.home {
+    display: flex;
+    background-color: pink;
+    color: white;
+}
+
+.home-kiri {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+}
+
+.home-kanan {
+    display: flex;
+    gap: 10px;
+    margin-left: auto;
+}
+
+img {
+    display: flex;
+    width: 30%;
+    height: auto;
+    padding: 10px;
+    padding-right: 20px;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: pink;
+    color: white;
+    padding: 10px;
+}
+
+.about {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+    
+}
